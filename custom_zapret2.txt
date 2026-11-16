@@ -178417,7 +178417,6 @@
 ||aloha-plants.online^
 ||alohaslots.com^
 ||aloha-surf.ru^
-||alohatube.com^
 ||alo.heavycloud.top^
 ||alokis.com^
 ||alokis.ru^
@@ -228227,7 +228226,6 @@
 ||beam1.kooduusph.site^
 ||beambroker.net^
 ||beammp.com^
-||beamng.com^
 ||beamng.gmbh^
 ||beamng.tech^
 ||beam-shot.ru^
@@ -269686,7 +269684,6 @@
 ||capriongroup.com^
 ||capriwimmelbook.com^
 ||capr-vgapo.ru^
-||caps1cdn.adultempire.com^
 ||capsgallery.ru^
 ||capsharetrades24.info^
 ||capsizedepot.pics^
@@ -343595,7 +343592,6 @@
 ||cryptogear.website^
 ||cryptogem.store^
 ||crypto-generator.site^
-||cryptogenisuspro.com^
 ||cryptogid.org^
 ||cryptoglobaltrade.com^
 ||cryptoglob.info^
@@ -432721,7 +432717,6 @@
 ||fapomania.com^
 ||faponic.com^
 ||fapon.xyz^
-||fapopedia.net^
 ||fapos.net^
 ||fappedia.com^
 ||fappeningbook.com^
@@ -492573,7 +492568,6 @@
 ||geninsib.ru^
 ||gen-invest.xyz^
 ||geniuewealth.com^
-||geni.us^
 ||geniusai.monster^
 ||geniusassets.org^
 ||geniusbarricade.online^
@@ -492601,16 +492595,6 @@
 ||geniustradeoptions.live^
 ||geniustrade.tech^
 ||geniusxm.com^
-||geniuusccorrp.online^
-||geniuuscooursse.shop^
-||geniuuscourse.shop^
-||geniuusprrograam.shop^
-||geniuussaafetty.online^
-||geniuussaffety.online^
-||geniuussttuddy.shop^
-||geniuussttuddy.site^
-||geniuustrrusst.shop^
-||geniuuswoorlld.online^
 ||genix.digital^
 ||genixearn.com^
 ||genixpremiumexchange.com^
@@ -510029,7 +510013,6 @@
 ||goliaf-club.ru^
 ||goliaf-podokonnik.ru^
 ||golie.boombo.biz^
-||goliedamy.ru^
 ||goliedevki.cc^
 ||goliedevki.click^
 ||goliedevki.cyou^
@@ -543640,8 +543623,6 @@
 ||ingener-remont.ru^
 ||ingeniarte.com^
 ||ingenierie.ru^
-||ingeniousenterprise.club^
-||ingeniousenterprise.top^
 ||ingeolkom-mos.ru^
 ||ingerimaja.com^
 ||ingerly.ru^
@@ -606006,7 +605987,6 @@
 ||kokose.one^
 ||kokose.org^
 ||kokoses.cc^
-||kokoses.click^
 ||kokoses.fans^
 ||kokoses.link^
 ||kokoses.one^
@@ -658238,7 +658218,6 @@
 ||lesbiantube.tv^
 ||lesbianxxxlab.com^
 ||lesbifuck.com^
-||lesbify.com^
 ||lesbigay.org^
 ||lesbigo.com^
 ||lesbi.ru^
@@ -847190,7 +847169,6 @@
 ||play-vc1yb.com^
 ||play-vclb24.com^
 ||playvfortuna.com^
-||playvids.com^
 ||play.vipcasino.ca^
 ||playvip-vulcan.com^
 ||play.virtoo.ru^
@@ -879579,8 +879557,6 @@
 ||probiv.app^
 ||probiv.bet^
 ||probiv.blog^
-||probiv.bot^
-||probiv-bot.org^
 ||probivboty.com^
 ||probiv.cloud^
 ||probiv.club^
@@ -890066,7 +890042,6 @@
 ||punevao0.pro^
 ||punezii1.pro^
 ||pungey.quest^
-||punishworld.com^
 ||punjab.gov.pk^
 ||punjabipedia.org^
 ||punjabvirsa.com^
@@ -978632,7 +978607,6 @@
 ||shamballajewelry.ru^
 ||shamcenter.site^
 ||shameles.online^
-||shameless.com^
 ||shameless.xtubezoo.shop^
 ||shameless.zoohardcore.shop^
 ||shameless.zoolover.shop^
@@ -1027691,7 +1027665,6 @@
 ||swaga.cc^
 ||swaga.space^
 ||swagger.io^
-||swag.live^
 ||swagman.ru^
 ||swaillze.erokomiksi.fun^
 ||swakolkata.org^
@@ -1036484,7 +1036457,6 @@
 ||telerga.ph^
 ||telerus.top^
 ||telescopow.net^
-||telesearch.me^
 ||telesee.net^
 ||teleshow.club^
 ||telesilip.su^
@@ -1181450,7 +1181422,6 @@
 ||www.almorrisbaseball.com^
 ||www.almuhja.com^
 ||www.alohashark.com^
-||www.alohatube.com^
 ||www.alokis.com^
 ||www.alpaland.ru^
 ||www.alparifxrus.info^
@@ -1181694,7 +1181665,6 @@
 ||www.antifriztv-iptv.com^
 ||www.antifrizvip-tv.com^
 ||www.antiksforum.ru^
-||www.antiland.com^
 ||www.antitobacco.ru^
 ||www.anti-tor.top^
 ||www.anti-vulcan.ru^
@@ -1185391,7 +1185361,6 @@
 ||www.chem696.biz^
 ||www.chembro.biz^
 ||www.chemi696.biz^
-||www.chemicalbook.com^
 ||www.chemicalcollective.net^
 ||www.chemicalfrog.com^
 ||www.chemicalheaven24.com^
@@ -1186399,7 +1186368,6 @@
 ||www.dingtone.me^
 ||www.dinhtuland.com^
 ||www.dinomc47.ru^
-||www.dinotube.com^
 ||www.diomid-personal.ru^
 ||www.diosaplanta.com^
 ||www.dip2021.de^
@@ -1195869,7 +1195837,6 @@
 ||www.oddsmath.com^
 ||www.oddsoddsodds.com^
 ||www.oddsportal1.com^
-||www.oddsportal.com^
 ||www.oddsring.com^
 ||www.odds-scanner.com^
 ||www.oddsshark.com^
@@ -1197700,7 +1197667,6 @@
 ||www.playuklotto.com^
 ||www.playup.com.au^
 ||www.playusa.com^
-||www.playvids.com^
 ||www.play-vulcancasino.com^
 ||www.playvulcancasino.com^
 ||www.play-vulcangames.com^
@@ -1200151,7 +1200117,6 @@
 ||www.shakuhachiclub.ru^
 ||www.shalatova.ru^
 ||www.shamanic-extracts.com^
-||www.shameless.com^
 ||www.shamilodamanov.live^
 ||www.shamilonline.org^
 ||www.shamuz.net^
@@ -1205017,7 +1204982,6 @@
 ||www.xxx-cartoons.com^
 ||www.xxxcartoonsex.net^
 ||www.xxxcookie.net^
-||www.xxxdinotube.com^
 ||www.xxxfiles.com^
 ||www.xxxfucd.com^
 ||www.xxxfucker.com^
