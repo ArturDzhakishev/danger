@@ -182319,7 +182319,6 @@
 ||anitype4k.xyz^
 ||anitype.fun^
 ||anitype.me^
-||anitype.net^
 ||anitype.online^
 ||anitype.ru^
 ||anitype.su^
@@ -318365,7 +318364,6 @@
 ||cdn.freetv.icu^
 ||cdn.gumer.info^
 ||cdn.habitatspb.ru^
-||cdn.imagedeliveries.com^
 ||cdn-images.imagevenue.com^
 ||cdn-kyocera.ru^
 ||cdn.laola1.live^
@@ -552393,7 +552391,6 @@
 ||issueuitryii.pro^
 ||issueyffeqyitray.pro^
 ||issuhub.com^
-||issuu.com^
 ||is-sw.net^
 ||issydesign.nl^
 ||ist3-1.filesor.com^
@@ -706951,7 +706948,6 @@
 ||mercadolibre.com.ec^
 ||mercadolibre.com.ni^
 ||mercadolibre.com.ve^
-||mercadolivre.com.br^
 ||mercadoxgptapp.com^
 ||mercadoxpro.com^
 ||mercanzugj.ru^
@@ -744123,7 +744119,6 @@
 ||mysosu.ru^
 ||mysotegs.com^
 ||my-sovcombank.pro^
-||myspace.com^
 ||myspb24.ru^
 ||myspeech.ru^
 ||myspeechwriting.ru^
@@ -785859,7 +785854,6 @@
 ||pb-akcent.ru^
 ||pbandjsales.ca^
 ||pb-arena.ru^
-||pbase.com^
 ||pbastarrica.com^
 ||pbays.biz^
 ||pbays.online^
@@ -1185557,7 +1185551,6 @@
 ||www.cougarscravekittenss.com^
 ||www.counteroffensive.news^
 ||www.countries.ru^
-||www.coursehero.com^
 ||www.couteauazur.com^
 ||www.coutellerie-tourangelle.com^
 ||www.covers.com^
@@ -1197447,7 +1197440,6 @@
 ||www.pmu.fr^
 ||www.pmvip.club^
 ||www.pmvipclub.com^
-||www.pngfind.com^
 ||www.pngitem.com^
 ||www.pni20.ru^
 ||www.pnivladimir.ru^
@@ -1204339,7 +1204331,6 @@
 ||wwwwwww.videocatalog.ru^
 ||www.wwwxxx.club^
 ||www.wyepp-azinomo-bile.icu^
-||www.wykop.pl^
 ||www.wyldpartygirls.com^
 ||www.wyszukiwarkamp3.com.pl^
 ||www.x1942-az-ino777.best^
@@ -1205429,7 +1205420,6 @@
 ||wykehamist.quest^
 ||wykewie9.pro^
 ||wykinai3.pro^
-||wykop.pl^
 ||wykyvia9.pro^
 ||wyl1caim24.com^
 ||wyl1can.com^
